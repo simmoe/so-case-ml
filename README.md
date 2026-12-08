@@ -2,6 +2,8 @@
 
 Programmering B og Matematik A · 2.g HTX · individuel opgave
 
+**Demoer:** [Data cleaner](https://simmoe.github.io/so-case-ml/01_data_cleaner/) · [KNN start](https://simmoe.github.io/so-case-ml/02_knn_start/) · [KNN færdig](https://simmoe.github.io/so-case-ml/03_knn_faerdig/) · [K-means](https://simmoe.github.io/so-case-ml/04_k_means/)
+
 I dette forløb undersøger vi, hvordan en computer kan lære at sortere data, som den aldrig har set før, ved at kigge på data, den allerede kender. I vælger selv et datasæt, bygger en model i JavaScript, der forudsiger en kategori, og undersøger med matematik, hvor meget I kan stole på den.
 
 Forløbet handler om klassifikation: k-nearest neighbour (KNN) til data med labels og k-means til data uden labels.
