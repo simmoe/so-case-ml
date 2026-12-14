@@ -1,0 +1,9 @@
+title: "SO-case: Machine learning med k-nearest neighbour"
+description: "SO-case om machine learning med KNN og k-means i Programmering B og Matematik A: data, rensning, klassifikation og klynger."
+lang: da
+locale: da_DK
+url: https://simmoe.github.io
+baseurl: /so-case-ml
+image: /og.png
+twitter:
+  card: summary_large_image
